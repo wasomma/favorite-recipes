@@ -3,7 +3,7 @@
 Soft, chewy cinnamon cookies made with almond flour and brown sugar instead of regular flour and white sugar. Gluten-free, one bowl, no mixer.
 
 - **Method:** Countertop convection oven
-- **Time:** 20 minutes, plus 20 to 30 minutes to chill
+- **Time:** 30 minutes, plus 20 to 30 minutes to chill and 10 minutes to cool
 - **Serves:** Makes 14 to 16 cookies
 - **First made:** Not yet (planned December 2026)
 
